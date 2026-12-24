@@ -1,2 +1,2 @@
 # testrepo
-# For reviewing and sanitizing Github
+## For reviewing and sanitizing GitHub
